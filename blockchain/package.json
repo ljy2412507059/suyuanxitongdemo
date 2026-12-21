@@ -10,7 +10,11 @@
     "node:supplier": "node node.js --node supplier",
     "node:carrier": "node node.js --node carrier",
     "node:bonded": "node node.js --node bonded",
-    "node:customs": "node node.js --node customs"
+    "node:customs": "node node.js --node customs",
+    "node:gongyingshang": "node node.js --node supplier",
+    "node:wuliu": "node node.js --node carrier",
+    "node:baoshui": "node node.js --node bonded",
+    "node:haiguan": "node node.js --node customs"
   },
   "dependencies": {
     "cors": "^2.8.5",

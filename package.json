@@ -9,7 +9,11 @@
     "chain": "node blockchain/launch.js",
     "backend": "node backend/server.js",
     "frontend": "npm --prefix frontend run dev",
-    "check": "node scripts/smoke-test.js"
+    "check": "node scripts/smoke-test.js",
+    "node:gongyingshang": "node blockchain/node.js --node supplier",
+    "node:wuliu": "node blockchain/node.js --node carrier",
+    "node:baoshui": "node blockchain/node.js --node bonded",
+    "node:haiguan": "node blockchain/node.js --node customs"
   },
   "dependencies": {
     "cors": "^2.8.5",

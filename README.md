@@ -66,6 +66,17 @@ http://127.0.0.1:5180
 
 另可分开启动（三个终端）：`npm run chain` / `npm run backend` / `npm run frontend`。
 
+**单独启动某个联盟节点**（在根目录或 `blockchain/` 目录均可，脚本名同时提供英文与拼音两种写法）：
+
+| 节点 | 命令（拼音） | 命令（英文） | 端口 |
+| --- | --- | --- | --- |
+| 境外供应商 | `npm run node:gongyingshang` | `npm run node:supplier` | 7101 |
+| 国际物流承运 | `npm run node:wuliu` | `npm run node:carrier` | 7102 |
+| 自贸港保税仓 | `npm run node:baoshui` | `npm run node:bonded` | 7103 |
+| 口岸海关监管 | `npm run node:haiguan` | `npm run node:customs` | 7104 |
+
+> 单独启动单个节点只为观察节点行为（如直连 `http://127.0.0.1:7101/chain/info`）；完整演示请用 `npm start`，否则其他节点与后端不会启动，且同一端口不能重复启动。
+
 **全流程联调**（会写入演示数据，可用于报告截图）：`npm run check`。
 
 ## 三、业务方与环节设计
