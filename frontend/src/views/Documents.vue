@@ -39,7 +39,7 @@
     <div class="grid left-wide">
       <div class="card">
         <h3 class="card-title"><span class="bar"></span>链下单证列表</h3>
-        <table class="table">
+        <div class="table-wrap"><table class="table">
           <thead><tr><th>文件</th><th>SHA-256 指纹</th><th>大小</th><th>上传时间</th><th></th></tr></thead>
           <tbody>
             <tr v-for="d in docs" :key="d.docId">
@@ -54,7 +54,7 @@
             </tr>
             <tr v-if="!docs.length"><td colspan="5" class="empty">暂无单证</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
       <div class="card">
         <h3 class="card-title"><span class="bar"></span>链上单证锚点</h3>

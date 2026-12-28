@@ -61,7 +61,7 @@
     <div class="card">
       <h3 class="card-title"><span class="bar"></span>最新区块</h3>
       <p class="card-sub">数据来源：{{ ledger.sourceName || '健康节点' }} · 整链校验 {{ ledger.chainValid ? '通过' : '异常' }}</p>
-      <table class="table">
+      <div class="table-wrap"><table class="table">
         <thead><tr><th>高度</th><th>区块哈希</th><th>Merkle 根</th><th>提议节点</th><th>交易 / 背书</th><th>出块时间</th></tr></thead>
         <tbody>
           <tr v-for="b in recent" :key="b.hash">
@@ -74,7 +74,7 @@
           </tr>
           <tr v-if="!recent.length"><td colspan="6" class="empty">暂无区块数据，请确认联盟链节点已启动</td></tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
   </div>
 </template>

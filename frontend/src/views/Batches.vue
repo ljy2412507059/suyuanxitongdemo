@@ -9,7 +9,7 @@
       <div class="card">
         <h3 class="card-title"><span class="bar"></span>已建档批次</h3>
         <p class="card-sub">溯源码在链下档案与链上历史交易中双重排重，避免重复建档。</p>
-        <table class="table">
+        <div class="table-wrap"><table class="table">
           <thead><tr><th>溯源码</th><th>商品名称</th><th>商品编码</th><th>原产地</th><th>规格</th><th>建档时间</th><th></th></tr></thead>
           <tbody>
             <tr v-for="b in batches" :key="b.batchId">
@@ -23,7 +23,7 @@
             </tr>
             <tr v-if="!batches.length"><td colspan="7" class="empty">暂无批次档案，请在右侧建档</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <div class="card">
